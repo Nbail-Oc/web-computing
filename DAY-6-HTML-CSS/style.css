@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.container1 {
+    display: flex;
+    gap: 15px;
+    background-color: blueviolet;
+    padding: 20px;
+    margin: 30px;
+    width: max-content;
+
+}
+
+.nested {
+    width: 100px;
+    height: 100px;
+    background-color: lightblue;
+    border: 2px solid steelblue;
+    margin: 0px  30px 0px 30px;
+}
+
+.container2 {
+    display: flex;
+    gap: 15px;
+    background-color: blueviolet;
+    padding: 20px;
+    margin: 30px;
+    width: max-content;
+    height: max-content;
+    flex-direction: column;
+    
+}
+
+.nested2 {
+    width: 100px;
+    height: 100px;
+    background-color: lightblue;
+    border: 2px solid steelblue;
+    margin: 0px  30px 0px 30px;
+}
+
+.gcont{
+    display: grid;
+    background-color: chocolate;
+    height: max-content;
+    grid-template-columns: 25% 25% 25% 25%;
+
+}
+
+.gn{
+    background-color: chartreuse;
+    border: 2px;
+    margin: 2vh;
+    height: 100px;
+    width: 100px;
+
+}

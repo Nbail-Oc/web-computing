@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>External CSS Animations</title>
+
+    <!-- External Animate.css and Hover.css libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        .container {
+            background-color: aqua;
+            padding: 20px;
+            min-height: 260px;
+            transition: background-color 0.5s ease;
+        }
+
+        .container:hover {
+            background-color: lightgreen;
+        }
+
+        @keyframes mymove {
+            from { transform: translateX(0); background-color: red; }
+            to { transform: translateX(500px); background-color: blue; }
+        }
+
+        .child {
+            background-color: red;
+            height: 50px;
+            width: 50px;
+            margin: 10px;
+            animation: mymove 3s ease-in-out infinite alternate;
+        }
+
+        .title {
+            margin: 0 0 15px;
+        }
+
+        .info-card {
+            display: inline-block;
+            margin: 10px 10px 10px 0;
+            padding: 20px;
+            width: 180px;
+            background: white;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        .action-button {
+            margin-top: 10px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            background: navy;
+            color: white;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <h1 class="title animate__animated animate__bounceInDown">External Animation Demo</h1>
+
+        <section class="info-card hvr-float-shadow animate__animated animate__fadeInLeft">
+            <h2>Card One</h2>
+            <p>Hover and animate effects.</p>
+        </section>
+
+        <section class="info-card hvr-grow animate__animated animate__fadeInUp animate__delay-1s">
+            <h2>Card Two</h2>
+            <p>Powered by Hover.css.</p>
+        </section>
+
+        <button class="action-button hvr-bounce-in animate__animated animate__pulse animate__infinite">Learn More</button>
+
+        <div class="child hvr-pop"></div>
+        <div class="child hvr-wobble-horizontal"></div>
+        <div class="child hvr-pulse"></div>
+    </main>
+</body>
+</html>

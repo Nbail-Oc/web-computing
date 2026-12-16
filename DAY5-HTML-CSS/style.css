@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background-color: #f4f4f4;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-bottom: 8px;
+}
+
+.intro {
+  margin-top: 0;
+  color: #555;
+}
+
+.font-sample {
+  margin: 20px 0;
+  padding: 18px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.font-sample h2 {
+  margin: 0 0 10px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+.font-sample p {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+
+.font-sample small {
+  color: #666;
+}
+
+.serif p {
+  font-family: Georgia, serif;
+}
+
+.sans-serif p {
+  font-family: Arial, sans-serif;
+}
+
+.monospace p {
+  font-family: "Courier New", monospace;
+}
+
+.cursive p {
+  font-family: cursive;
+}
+
+.sugi {
+  font-family: "Dr Sugiyama", cursive;
+  font-weight: 100;
+  font-style: normal;
+  text-decoration: dotted underline;
+  font-size: 90px;
+}
+
+h2 {
+  border-width: 2px 8px 2px 8px;
+  border-style: dotted;
+  border-color: red;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+.grd {
+  height: 400px;
+  width: 100%;
+  background: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet);
+  /* background-size: 400% 100%; */
+  animation: gradient 10s ease infinite;
+}
+
+.mysection {
+  background-image: url('../DAY1-HTML/sample.png');
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+}
+
+.mysection h2, p{
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+#marg{
+  margin: 20 2 4 -10;
+  min-height: 400px;
+  min-width: 400px;
+  
+}

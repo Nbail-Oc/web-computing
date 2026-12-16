@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: rgb(0, 0, 0);
+        color: white;
+    }
+
+    @media (min-width: 400px){
+        body{
+            background-color: rgb(255, 255, 255);
+            color: black;
+        }
+
+        img{
+            content: url("../project-portfolio/banner.gif");
+        }
+
+    }
+
+
+    @media (max-height: 400px){
+        body{
+            background-color: rgb(0, 123, 14);
+            color: rgb(97, 65, 255);
+        }
+
+        img{
+            content: url("../project-portfolio/banner.gif");
+        }
+
+    }
+
+    @media (min-width: 400px) and (max-width: 600px){
+        body{
+            background-color: rgb(151, 0, 0);
+            color: rgb(142, 255, 166);
+        }
+
+        img{
+            content: url("../project-portfolio/profile.gif");
+        }
+    }
+</style>
+
+<body>
+    <h1>Media Queries</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.  Repudiandae neque accusamus ut nihil, veniam natus repellendus quas, error illum quos unde porro. Hic deleniti libero accusantium nemo voluptate vitae necessitatibus?
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.  Repudiandae neque accusamus ut nihil, veniam natus repellendus quas, error illum quos unde porro. Hic deleniti libero accusantium nemo voluptate vitae necessitatibus?</p>
+
+    <img src="../project-portfolio/profile.gif" alt="Scenic animation" width="500" height="500">
+</body>
+</html>

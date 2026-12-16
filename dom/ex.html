@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>new example</h1>
+    <button id="btn">Click me</button>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sunt rem dignissimos cupiditate, voluptatibus unde cumque. Dolorem deleniti maiores nisi doloremque, aperiam sunt obcaecati ratione unde corporis cumque atque, non temporibus.</p>
+    <div style="background-color: aqua;"> hi</div>
+    <script>
+        function change_appearance(){
+            
+            document.querySelector("p").innerHTML = "mouse inn... so changed the text"
+            document.querySelector("div").style = "background-color: red; color: white; font-size: 20px; padding: 10px;"
+
+        };
+
+        let btn = document.getElementById("btn");
+        btn.addEventListener("mouseover", change_appearance );
+
+        btn.addEventListener("mouseout", function(event){
+            console.log(event);
+            console.log("Event type", event.type);
+            document.querySelector("p").innerHTML = "mouse out... so changed the text again"
+            document.querySelector("div").style = "background-color: aqua; color: black; font-size: 16px; padding: 10px;"
+        })
+
+
+        
+    </script>
+</body>
+</html>

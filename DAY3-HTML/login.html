@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <a href="index.html">Back to Home</a>
+    <div style="display: flex; justify-content: space-between; width: 100%;">
+        <div style="height: 100vw; width: 50%;">
+            <img src="login-bg.png" alt="bg" width="100%" height="60%">
+        </div>
+
+        <div style="height: 100vw; width: 50%; background-color:rgb(252, 230, 204) ">
+            <h1>Login From below</h1>
+            <p>Login to explore the platform further</p>
+            <p>Practicing html forms</p>
+            <br>
+            <hr>
+            <h2>1. Basic form labels and input</h2>
+                <form action="/index.html" method="dialog">
+                    <label for="First Name">First Name</label> <br>
+                    <input type="text" placeholder="First Name" id="fname">
+                    <br>
+                    <br>
+                    <label for="last name">Last Name</label><br> <input type="text" placeholder="Last Name" id="lname">
+                    <br>
+                    <br>
+                    <label for="Password">Password</label>
+                    <br>
+                    <input type="text" placeholder="Password" id="pass">
+                    <br>
+                    <br>
+                    <button>Submit</button>
+                </form>
+            <hr>
+            <h2>2. More about forms</h2>
+            <form action="/submit" method="post">
+
+                <input type="text" placeholder="Name" id="name">
+                <input type="email" placeholder="Email" id="mail">
+                <input type="tel" placeholder="Phone Number" id="number">
+                <input type="checkbox" placeholder="Name" id="name">
+                <input type="color" placeholder="Email" id="mail">
+                <input type="datetime-local" placeholder="Phone Number" id="number">
+                <input type="file" placeholder="Name" id="name">
+                <input type="image" placeholder="Email" id="mail" src="login-bg.png" width="100px" height="100px">
+                <input type="password" placeholder="Phone Number" id="number">
+                <input type="range" placeholder="Name" id="name">
+                <input type="week" placeholder="Email" id="mail">
+                <input type="reset" placeholder="Phone Number" id="number">
+                <input type="search" placeholder="Name" id="name">
+                <input type="submit" placeholder="Email" id="mail">
+                <fieldset>
+                    <legend>Gender</legend>
+                    <label for="gender-male">
+                        <input type="radio" id="gender-male" name="gender" value="male"> Male
+                    </label>
+                    <label for="gender-female">
+                        <input type="radio" id="gender-female" name="gender" value="female"> Female
+                    </label>
+                </fieldset>
+                <label for="options">Choose an option:</label>
+                <select id="options" name="options" required>
+                    <option value="" disabled selected>Select an option</option>
+                    <option value="option1">web dev</option>
+                    <option value="option2">DT</option>
+                    <option value="option3">JAVA</option>
+                    <option value="option4">Python</option>
+                </select>
+                <select name="nested" id="nested" required>
+                    <option value="" disabled selected>Select a nested option</option>
+                    <optgroup label="subjects">
+                        <option value="nested1">web dev</option>
+                        <option value="nested2">java</option>
+                    </optgroup>
+                    <optgroup label="course">
+                        <option value="comp">computer</option>
+                        <option value="it">IT</option>
+                    </optgroup>
+                </select>
+                <textarea name="textarea" id="textarea" maxlength="50" placeholder="fill me up" rows="5" cols="10"></textarea>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

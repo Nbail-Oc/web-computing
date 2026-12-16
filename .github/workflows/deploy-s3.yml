@@ -6,7 +6,7 @@ name: Deploy Static Website to S3
     branches:
       - main
     paths:
-      - 'project-static-website-cicd/**'
+      - 'project-static-website-ci-cd/**'
       - '.github/workflows/deploy-s3.yml'
 
   workflow_dispatch:
@@ -22,10 +22,10 @@ jobs:
 
       - name: Validate project
         run: |
-          if [ -d project-static-website-cicd ] && [ -f project-static-website-cicd/index.html ]; then
+          if [ -d project-static-website-ci-cd ] && [ -f project-static-website-ci-cd/index.html ]; then
             echo "Build check passed"
           else
-            echo "Build check failed: missing project-static-website-cicd/index.html"
+            echo "Build check failed: missing project-static-website-ci-cd/index.html"
             exit 1
           fi
 
@@ -39,8 +39,8 @@ jobs:
 
       - name: Check website content
         run: |
-          test -f project-static-website-cicd/index.html
-          test -s project-static-website-cicd/index.html
+          test -f project-static-website-ci-cd/index.html
+          test -s project-static-website-ci-cd/index.html
 
 
   # Job 3: Deploy
@@ -60,8 +60,8 @@ jobs:
 
       - name: Deploy to S3
         run: |
-          aws s3 sync project-static-website-cicd/ \
-            s3://${{ secrets.S3_BUCKET_NAME }} \
+          aws s3 sync project-static-website-ci-cd/ \
+            s3://aws-day-2-nabil \
             --delete
 
 
